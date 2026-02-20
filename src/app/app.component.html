@@ -1,0 +1,15 @@
+<div class="content-wrapper">
+  <div class="title" appFitText>Time to {{ eventName() }}</div>
+  <app-countdown [targetDate]="selectedDate()"></app-countdown>
+  <app-quote></app-quote>
+  <div class="inputs-container">
+    <app-event-input
+      [(eventTitle)]="eventName"
+      (eventChange)="onEventChange($event)"
+    ></app-event-input>
+    <app-date-input
+      [(dateTitle)]="selectedDate"
+      (dateChange)="onDateChange($event)"
+    ></app-date-input>
+  </div>
+</div>

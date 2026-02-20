@@ -1,0 +1,46 @@
+.content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  gap: 6vh;
+  padding: 0 2vw;
+}
+
+.inputs-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 0.5vh;
+  padding: 0 2vw;
+
+  @media (orientation: landscape) {
+    flex-direction: row;
+    gap: 1vw;
+    width: 100%;
+  }
+
+  app-event-input,
+  app-date-input {
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+
+    @media (orientation: landscape) {
+      width: 50%;
+    }
+  }
+}
+
+.title {
+  color: #72035d;
+  text-align: center;
+  width: 100%;
+  white-space: nowrap;
+  font-size: 5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  box-sizing: border-box;
+}
