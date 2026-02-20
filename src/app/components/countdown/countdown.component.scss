@@ -1,0 +1,14 @@
+.countdown {
+  display: block;
+  padding: 1vh 2vw;
+
+  p {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    white-space: nowrap;
+    font-size: 4rem;
+    font-weight: 400;
+    line-height: 1.2;
+  }
+}
