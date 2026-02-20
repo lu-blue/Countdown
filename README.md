@@ -1,30 +1,34 @@
-# NcCountdown
+# NC Countdown
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.3.
+NC Countdown is a simple countdown app in which the user can see a real-time countdown until an event.
 
-## Development server
+![Alt text](src/assets/Landscape.png)
 
-To start a local development server, run:
+## Features
+
+- **Event Customization**: The users can enter an event title and see it displayed as a header
+- **Real-time Countdown**: The user can select a date in a calendar and see a live countdown display showing days, hours, minutes, and seconds
+- **Event and Date saved or changed**: The user can see their event title and date saved even after reloads, while they can also change them if needed
+- **Responsive Design**: The user can see the texts automatically adjusted when they change to devices with various screen sizes or orientations
+- **Inspirational Quotes**: The user can see a random motivational quote each time they refresh the page
+- **Intelligent Text Scaling**: Custom directive that maximizes font size while preventing overflow. It can be fairly easy to reuse it in new components.
+
+## Main technologies
+
+- Angular 20.3.3
+- Ionic Angular
+- TypeScript
+- SCSS
+
+## Getting Started
+
+To start the development server:
 
 ```bash
 ng serve
 ```
 
 Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
-
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
 
 ## Building
 
@@ -35,25 +39,3 @@ ng build
 ```
 
 This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
