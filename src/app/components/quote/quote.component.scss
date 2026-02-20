@@ -1,0 +1,20 @@
+.quote {
+  display: block;
+  padding: 0 2vw;
+
+  ion-spinner {
+    display: block;
+    margin: 0 auto;
+  }
+
+  p {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 1.3;
+  }
+}

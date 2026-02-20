@@ -1,0 +1,7 @@
+<div class="quote">
+  @if (isLoading()) {
+    <ion-spinner name="bubbles"></ion-spinner>
+  } @else {
+    <p appFitText>{{ quote() }}</p>
+  }
+</div>
